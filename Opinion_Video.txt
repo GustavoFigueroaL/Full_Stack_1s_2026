@@ -1,0 +1,8 @@
+Título: Análisis de Arquitectura - La Infraestructura de Mercado Libre
+Autor: Gustavo Figueroa
+
+Opinión técnica:
+Como estudiante de informática en mi segundo año, suelo enfocarme en que el código funcione a nivel local o en proyectos controlados, pero este caso demuestra que, a nivel empresarial, la prioridad absoluta es la resiliencia y la alta disponibilidad. Es interesante la necesidad obligada de transitar hacia una arquitectura de microservicios.
+
+El concepto que más me impactó:
+Definitivamente, el concepto que más me impactó fue "Fury", la plataforma in-house que ellos mismos crearon. Me parece genial cómo lograron abstraer toda la complejidad de la infraestructura de la nube para que los desarrolladores simplemente se enfoquen en tirar código y desplegar

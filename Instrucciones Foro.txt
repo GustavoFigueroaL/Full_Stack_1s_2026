@@ -1,0 +1,11 @@
+Instrucciones: Para validar sus competencias y prepararnos para la sesión práctica de este miércoles y sábado, deben realizar lo siguiente:
+
+
+
+Ver el video: https://youtu.be/6DpwMKNqoPk?si=jyuQtQyok8EJexNg o https://www.youtube.com/watch?v=6DpwMKNqoPk
+Desafío Técnico (Git): * En su GitHub personal (si no tienen cuenta, es el momento de crearla), creen un repositorio para la asignatura.
+Creen una rama (branch) llamada analisis-arquitectura.
+Suban un archivo (.md o .txt) con su opinión técnica sobre el video y el concepto que más les impactó.
+
+
+Entrega: Publiquen en este foro el link directo a su rama.
